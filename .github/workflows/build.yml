@@ -1,0 +1,27 @@
+name: Build Todofire
+on:
+  push:
+    branches: [fix-lista]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode y simuladores disponibles
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available | head -20
+      - name: pod install
+        working-directory: Todofire
+        run: pod install
+      - name: Compilar para simulador
+        working-directory: Todofire
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -workspace Todofire.xcworkspace \
+            -scheme Todofire \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO | tee build.log | tail -60
