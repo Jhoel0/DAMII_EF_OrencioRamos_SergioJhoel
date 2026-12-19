@@ -1,0 +1,375 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C60401F805D3913755BEE69 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6E5CEA743324B83C597C2D29 /* Main.storyboard */; };
+		3EDE8308CE921A3EEC092751 /* Pods_Todofire.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 791F5EBC6F6EEEF9665F31F7 /* Pods_Todofire.framework */; };
+		3EFCE58A6FDC05163AD5E62E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35886FD047BB948FF4D9A46D /* SceneDelegate.swift */; };
+		41AAED29BF69C2326D2C03D1 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F9485ADB9C46814D0BCAA67 /* HomeViewController.swift */; };
+		654AC2F840F0E24874BCF7B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5CFEFFD9F2CEEDB3374CDFD /* Assets.xcassets */; };
+		6DC6C28B4953BABF325CCCCB /* CatalogItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98BFF63EDDD330FD630C9ED2 /* CatalogItem.swift */; };
+		721B9BDE05DB44466F96028E /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757E99EBEACA0E44366F8BFF /* LoginViewController.swift */; };
+		90B429BBD5926B394C7C99FD /* MyTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F05F057AD80816269613557A /* MyTableViewCell.swift */; };
+		93024CB6EAE6BC1B327EBDA2 /* ListaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D92A0FF6F3091D6D81B1E0F3 /* ListaViewController.swift */; };
+		B6658FF9CEA10CF4058A32BE /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4302EC48296AD17D4C4BF4BC /* GoogleService-Info.plist */; };
+		D4398B579B5336BE0EDBA07A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF150C360C3FB6C7F53D5CF0 /* AppDelegate.swift */; };
+		E5A4168EB7CFF8852CDB2761 /* AppStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D194D7AA0215B818162DD3D0 /* AppStyle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		35886FD047BB948FF4D9A46D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		38A007151ABE87CC01A5B6E9 /* Todofire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Todofire.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4302EC48296AD17D4C4BF4BC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		45777BF3C91C0E19B31E47D2 /* Pods-Todofire.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Todofire.debug.xcconfig"; path = "Target Support Files/Pods-Todofire/Pods-Todofire.debug.xcconfig"; sourceTree = "<group>"; };
+		68962165DC9A7E204D8FB90E /* Pods-Todofire.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Todofire.release.xcconfig"; path = "Target Support Files/Pods-Todofire/Pods-Todofire.release.xcconfig"; sourceTree = "<group>"; };
+		6E5CEA743324B83C597C2D29 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		757E99EBEACA0E44366F8BFF /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		791F5EBC6F6EEEF9665F31F7 /* Pods_Todofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Todofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F9485ADB9C46814D0BCAA67 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		98BFF63EDDD330FD630C9ED2 /* CatalogItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogItem.swift; sourceTree = "<group>"; };
+		A5CFEFFD9F2CEEDB3374CDFD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BF150C360C3FB6C7F53D5CF0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C6D2312C513E9A0874062FD1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D194D7AA0215B818162DD3D0 /* AppStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStyle.swift; sourceTree = "<group>"; };
+		D92A0FF6F3091D6D81B1E0F3 /* ListaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaViewController.swift; sourceTree = "<group>"; };
+		F05F057AD80816269613557A /* MyTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTableViewCell.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EDE8308CE921A3EEC092751 /* Pods_Todofire.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C1AA289C42366D0ECB63C04 /* Directorio */ = {
+			isa = PBXGroup;
+			children = (
+				7F9485ADB9C46814D0BCAA67 /* HomeViewController.swift */,
+			);
+			path = Directorio;
+			sourceTree = "<group>";
+		};
+		18714378B349C643234CF182 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A5CFEFFD9F2CEEDB3374CDFD /* Assets.xcassets */,
+				4302EC48296AD17D4C4BF4BC /* GoogleService-Info.plist */,
+				6E5CEA743324B83C597C2D29 /* Main.storyboard */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		402CA917EC63EA80EF8AFBCE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				791F5EBC6F6EEEF9665F31F7 /* Pods_Todofire.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5FE21BE9D0B474E358402FC9 /* CatalogoWeb */ = {
+			isa = PBXGroup;
+			children = (
+				98BFF63EDDD330FD630C9ED2 /* CatalogItem.swift */,
+				D92A0FF6F3091D6D81B1E0F3 /* ListaViewController.swift */,
+				F05F057AD80816269613557A /* MyTableViewCell.swift */,
+			);
+			path = CatalogoWeb;
+			sourceTree = "<group>";
+		};
+		7867876E8C19AB642A8DFB10 /* Entrada */ = {
+			isa = PBXGroup;
+			children = (
+				757E99EBEACA0E44366F8BFF /* LoginViewController.swift */,
+			);
+			path = Entrada;
+			sourceTree = "<group>";
+		};
+		830CBD4D754EC43BF98FD624 /* Todofire */ = {
+			isa = PBXGroup;
+			children = (
+				5FE21BE9D0B474E358402FC9 /* CatalogoWeb */,
+				0C1AA289C42366D0ECB63C04 /* Directorio */,
+				7867876E8C19AB642A8DFB10 /* Entrada */,
+				C6D2312C513E9A0874062FD1 /* Info.plist */,
+				18714378B349C643234CF182 /* Resources */,
+				AAB322EFA589DBCC5FA11090 /* Sistema */,
+			);
+			path = Todofire;
+			sourceTree = "<group>";
+		};
+		AAB322EFA589DBCC5FA11090 /* Sistema */ = {
+			isa = PBXGroup;
+			children = (
+				BF150C360C3FB6C7F53D5CF0 /* AppDelegate.swift */,
+				35886FD047BB948FF4D9A46D /* SceneDelegate.swift */,
+				D194D7AA0215B818162DD3D0 /* AppStyle.swift */,
+			);
+			path = Sistema;
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				830CBD4D754EC43BF98FD624 /* Todofire */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+				BC24E6DD5A42ECD4D0C16F01 /* Pods */,
+				402CA917EC63EA80EF8AFBCE /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		BC24E6DD5A42ECD4D0C16F01 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				45777BF3C91C0E19B31E47D2 /* Pods-Todofire.debug.xcconfig */,
+				68962165DC9A7E204D8FB90E /* Pods-Todofire.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38A007151ABE87CC01A5B6E9 /* Todofire.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* Todofire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D61E3363DEF3F4E448C68105 /* Build configuration list for PBXNativeTarget "Todofire" */;
+			buildPhases = (
+				9D1004AC141B5DCB6923A032 /* [CP] Check Pods Manifest.lock */,
+				BCE16DD0260827ECF338C787 /* Sources */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				0189424A5A60FED329FA868E /* Resources */,
+				E32EC2939D075722846C8A8E /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Todofire;
+			productName = Todofire;
+			productReference = 38A007151ABE87CC01A5B6E9 /* Todofire.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					0E8A3AD980EC179856012B7E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 793D6D7C60BD6329D6F91FDB /* Build configuration list for PBXProject "Todofire" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			knownRegions = (
+				es,
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* Todofire */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				654AC2F840F0E24874BCF7B5 /* Assets.xcassets in Resources */,
+				B6658FF9CEA10CF4058A32BE /* GoogleService-Info.plist in Resources */,
+				0C60401F805D3913755BEE69 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9D1004AC141B5DCB6923A032 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Todofire-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E32EC2939D075722846C8A8E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Todofire/Pods-Todofire-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Todofire/Pods-Todofire-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Todofire/Pods-Todofire-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DC6C28B4953BABF325CCCCB /* CatalogItem.swift in Sources */,
+				93024CB6EAE6BC1B327EBDA2 /* ListaViewController.swift in Sources */,
+				90B429BBD5926B394C7C99FD /* MyTableViewCell.swift in Sources */,
+				41AAED29BF69C2326D2C03D1 /* HomeViewController.swift in Sources */,
+				721B9BDE05DB44466F96028E /* LoginViewController.swift in Sources */,
+				D4398B579B5336BE0EDBA07A /* AppDelegate.swift in Sources */,
+				3EFCE58A6FDC05163AD5E62E /* SceneDelegate.swift in Sources */,
+				E5A4168EB7CFF8852CDB2761 /* AppStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5283471FF90C511CFE244FFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		59E1BEE911F66DA37FEBACDC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 45777BF3C91C0E19B31E47D2 /* Pods-Todofire.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Todofire/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cibertec.ef.sergioorencioramos.todofire;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB52CB08E0FDF02BF6C67C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F4C425279CD5DDD18FD6DC6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68962165DC9A7E204D8FB90E /* Pods-Todofire.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Todofire/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cibertec.ef.sergioorencioramos.todofire;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		793D6D7C60BD6329D6F91FDB /* Build configuration list for PBXProject "Todofire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB52CB08E0FDF02BF6C67C33 /* Debug */,
+				5283471FF90C511CFE244FFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D61E3363DEF3F4E448C68105 /* Build configuration list for PBXNativeTarget "Todofire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				59E1BEE911F66DA37FEBACDC /* Debug */,
+				F4C425279CD5DDD18FD6DC6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
